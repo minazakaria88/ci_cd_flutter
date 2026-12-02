@@ -80,7 +80,7 @@ jobs:
       - name: Distribute APK to Firebase App Distribution
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         env:
-          FIREBASE_APP_ID: ${{ secrets.FIREBASE_APP_ID }}
+          FIREBASE_APP_ID: "1:1022441516681:android:ead6d6cf4f49da57176058"
           COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           npm install -g firebase-tools
