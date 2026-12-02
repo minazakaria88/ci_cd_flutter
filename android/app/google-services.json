@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022441516681",
+    "project_id": "cicdflutter-dd07b",
+    "storage_bucket": "cicdflutter-dd07b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022441516681:android:ead6d6cf4f49da57176058",
+        "android_client_info": {
+          "package_name": "com.example.ci_cd_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkWtkvB2vHp2k7N4bs6vfjxs4TK4Qyglk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
